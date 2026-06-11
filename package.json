@@ -1,0 +1,25 @@
+{
+  "name": "pp-demo",
+  "type": "module",
+  "version": "1.0.0",
+  "homepage": "https://github.com/karry-thm/pp-demo#readme",
+  "bugs": {
+    "url": "https://github.com/karry-thm/pp-demo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/karry-thm/pp-demo.git"
+  },
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/app.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@paypal/paypal-server-sdk": "^2.0.0",
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.3"
+  }
+}
